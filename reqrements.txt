@@ -1,0 +1,6 @@
+keyboard==0.13.5
+pillow==12.1.1
+pynput==1.8.1
+pyperclip==1.11.0
+pystray==0.19.5
+six==1.17.0
